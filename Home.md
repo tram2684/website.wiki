@@ -1,0 +1,1 @@
+I'm making a website for a "religion" me and my friend made. I'm currently trying to create a register and login system with php, but I'm pretty new at php and I'm facing plenty of problems with my code.
